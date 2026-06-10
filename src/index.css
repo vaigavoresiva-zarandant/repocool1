@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom electric green styling values for RepoCool */
+.text-nvidia {
+  color: #76b900;
+}
+
+.bg-nvidia {
+  background-color: #76b900;
+}
+
+.border-nvidia {
+  border-color: #76b900;
+}
+
+.focus-ring-nvidia:focus {
+  outline: 2px solid #76b900;
+  outline-offset: 1px;
+}
+
+/* Scrollbar tweaks */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #76b900;
+}
+
+@keyframes pulse-nvidia {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.animate-pulse-nvidia {
+  animation: pulse-nvidia 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+

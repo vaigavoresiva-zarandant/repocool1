@@ -1,0 +1,6 @@
+{
+  "name": "RepoCool",
+  "description": "Agente especialista en convertir repositorios para despliegue automático en Coolify vía Docker con NVIDIA NIM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
